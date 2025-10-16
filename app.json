@@ -1,0 +1,47 @@
+{
+  "expo": {
+    "name": "아파트 차량 관리",
+    "slug": "apartment-vehicle-tracker",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "차량 번호판을 인식하기 위해 카메라 권한이 필요합니다.",
+        "NSPhotoLibraryUsageDescription": "사진을 저장하기 위해 사진 라이브러리 권한이 필요합니다."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#FFFFFF"
+      },
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.READ_EXTERNAL_STORAGE"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "앱이 차량 번호판을 인식하기 위해 카메라에 접근할 수 있도록 허용해주세요."
+        }
+      ]
+    ]
+  }
+}
